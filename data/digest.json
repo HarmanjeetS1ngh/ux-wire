@@ -1,6 +1,258 @@
 {
-  "updatedAt": "2026-12-09T19:34:31.069Z",
+  "updatedAt": "2026-12-10T21:33:18.610Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "1nkcr8k",
+          "title": "Google engineer resigns over 'reckless pace of AI development'",
+          "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T21:19:36Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "1awq3k8",
+          "title": "Everybody is a sh*t designer: why design is being overlooked",
+          "link": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-10T20:37:14.000Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "5e2l3z",
+          "title": "I’ve seen this movie before: what past technology waves tell us about AI",
+          "link": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-10T20:36:39.000Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 26,
+          "isHighlight": true
+        },
+        {
+          "id": "1jw35hu",
+          "title": "Design, meet the lawyers",
+          "link": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-10T20:35:42.000Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "1dzniqq",
+          "title": "Form follows prompt",
+          "link": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-10T20:35:13.000Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "wa3ayk",
+          "title": "Sunflower's AI email app is designed to make your inbox a calmer place",
+          "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T20:05:55Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "6zpci3",
+          "title": "What Makes Generated UI Good?",
+          "link": "https://leoii22.com/blog/2026/when-ai-designs-what-makes-ui-good/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T20:05:46Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "cej7fo",
+          "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+          "link": "https://merrai.co/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T18:57:55Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "i4d1n0",
+          "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+          "link": "https://news.ycombinator.com/item?id=50840628",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T16:47:56Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "rw2x1l",
+          "title": "Show HN: ElixiCAD – Turn a 2D floor plan into a constructible 3D building",
+          "link": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T15:28:10Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "3dhcsp",
+          "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+          "link": "https://whyileftgoogle.ai/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T14:57:43Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "1xhte7z",
+          "title": "Why You Should Hide Your Optional Form Fields",
+          "link": "https://uxmovement.com/forms/why-you-should-hide-your-optional-form-fields/",
+          "source": "UX Movement",
+          "publishedAt": "2026-12-10T14:18:51.000Z",
+          "summary": "Do you have optional fields on your form? If so, consider hiding them. Optional fields are less important than required ones, so they shouldn’t distract users. However, they often steal the user’s focused attention and…",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "13qk2ix",
+          "title": "Claude Prompting 2.0: 8 New Rules for Better Results",
+          "link": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
+          "source": "UX Planet",
+          "publishedAt": "2026-12-10T12:42:32.000Z",
+          "summary": "Anthropic recently published an article covering common anti-patterns that negatively affect the performance of the latest Claude AI… Continue reading on UX Planet »",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 23,
+          "isHighlight": false
+        },
+        {
+          "id": "sxcofc",
+          "title": "Show HN: Migr8 – Flyway-inspired database migrations in Python",
+          "link": "https://github.com/mrbald/migr8",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-10T11:03:02Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "j75hka",
+          "title": "Help Text vs Tooltips: Which Is Better for Forms",
+          "link": "https://uxmovement.com/forms/help-text-vs-tooltips-which-is-better-for-forms/",
+          "source": "UX Movement",
+          "publishedAt": "2026-12-09T23:11:58.000Z",
+          "summary": "A label isn’t always enough to explain a complex form field to users. They may have other looming questions that prevent them from entering their information. It’s up to you to provide context to ambiguous fields using…",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "yv7h7m",
+          "title": "Temp love: why de-slopping comes too late",
+          "link": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-09T22:01:28.000Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "onzhvn",
+          "title": "AI slop has an author",
+          "link": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-09T21:55:58.000Z",
+          "summary": "When AI-assisted work is sloppy, is it the tool that should get the blame? Continue reading on UX Collective »",
+          "categories": [
+            "AI",
+            "Tool"
+          ],
+          "level": "General",
+          "impactScore": 28,
+          "isHighlight": true
+        },
+        {
+          "id": "jfn7g8",
+          "title": "Designing Google for the AI Era",
+          "link": "https://design.google/library/google-ai-era-visual-identity",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T20:01:41Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "xylrqo",
+          "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+          "link": "https://commonplace-technologies.github.io/kernel/testbed/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T13:21:22Z",
+          "summary": "",
+          "categories": [],
+          "level": "Advanced",
+          "impactScore": 18,
+          "isHighlight": false
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
@@ -22909,334 +23161,6 @@
           "level": "General",
           "impactScore": 27,
           "isHighlight": true
-        }
-      ]
-    },
-    {
-      "date": "2026-07-31",
-      "items": [
-        {
-          "id": "1b0e3ot",
-          "title": "Show HN: One page personal calendar with hierarchy",
-          "link": "https://news.ycombinator.com/item?id=49119723",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-31T06:33:17Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "49falg",
-          "title": "UX Designers at Google - how are your orgs expecting you to integrate AI into your workflows?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vbcaed/ux_designers_at_google_how_are_your_orgs/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-07-31T01:14:11.000Z",
-          "summary": "I might be returning to work at Google, and things have changed since I've been there. Org level priorities apparently in Core to have designers 'fluent in AI'. Just curious in what ways AI is being integrated into team…",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 17,
-          "isHighlight": false
-        },
-        {
-          "id": "15nbxqh",
-          "title": "Show HN: Pomi – standalone voice agent running on the Rabbit R1",
-          "link": "https://github.com/sidmohan0/pomi",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T22:49:03Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "joelzo",
-          "title": "Jakob’s law: How to apply it as AI collapses surfaces into one chat box",
-          "link": "https://uxdesign.cc/jakobs-law-how-to-apply-it-as-ai-collapses-surfaces-into-one-chat-box-d8ebc9a727db?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "publishedAt": "2026-07-30T22:36:31.000Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "Beginner",
-          "impactScore": 26,
-          "isHighlight": true
-        },
-        {
-          "id": "umdnj7",
-          "title": "Rethinking friction in an AI world",
-          "link": "https://uxdesign.cc/rethinking-friction-in-an-ai-world-8f361d62ab5e?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "publishedAt": "2026-07-30T22:33:38.000Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 26,
-          "isHighlight": true
-        },
-        {
-          "id": "td2mnr",
-          "title": "After failing hidden test cases, I built a systematic checklist for",
-          "link": "https://leetcopilot.dev/blog/how-to-design-test-cases-for-leetcode-problems",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T19:18:27Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "18ly3dx",
-          "title": "I'm starting to lose my love for product design. Is it the industry, AI, or just me?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vb0ht9/im_starting_to_lose_my_love_for_product_design_is/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-07-30T17:38:08.000Z",
-          "summary": "Lately I've been questioning whether product design is still the right career for me. I'm not sure if it's because of the jobs I've had, the rise of AI, or whether I'm just not cut out for it anymore. Before becoming a…",
-          "categories": [
-            "AI",
-            "Career"
-          ],
-          "level": "General",
-          "impactScore": 19,
-          "isHighlight": false
-        },
-        {
-          "id": "1b09njq",
-          "title": "AI policies that don't suck",
-          "link": "https://news.ycombinator.com/item?id=49112835",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T17:13:21Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "38y6tk",
-          "title": "Can Gamma Replace PowerPoint and Figma for Product Presentations?",
-          "link": "https://uxplanet.org/can-gamma-replace-powerpoint-and-figma-for-product-presentations-1c11308040b2?source=rss----819cc2aaeee0---4",
-          "source": "UX Planet",
-          "publishedAt": "2026-07-30T16:23:40.000Z",
-          "summary": "",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 23,
-          "isHighlight": true
-        },
-        {
-          "id": "17gkarf",
-          "title": "Show HN: Drug Boat, Strike",
-          "link": "https://drugboatstrike.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T15:59:23Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "gyrtnz",
-          "title": "Squares – Browser-based quantum circuit designer, simulator, and AI assistant",
-          "link": "https://squaresquant.com",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T15:45:04Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "15k63r4",
-          "title": "Designing Docs for AI Agents",
-          "link": "https://www.jamdesk.com/blog/designing-docs-for-ai-agents",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T15:42:44Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "y8lhi6",
-          "title": "Information architecture is the foundation AI is starving for",
-          "link": "https://uxdesign.cc/information-architecture-is-the-foundation-artificial-intelligence-is-starving-for-1d91fb5bf59f",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T14:53:58Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "Advanced",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "1hcb520",
-          "title": "How we secure Figma's internal systems with agents",
-          "link": "https://www.figma.com/blog/how-we-secure-figmas-internal-systems-with-agents/",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T14:51:23Z",
-          "summary": "",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "1iissfy",
-          "title": "Show HN: Figranium – Open-source visual Playwright control plane (Docker, API)",
-          "link": "https://figranium.dev",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T14:00:58Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "164z008",
-          "title": "Launch HN: Prized (YC S26) – Let non-engineer staff build secure internal tools",
-          "link": "https://prized.dev",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T13:29:03Z",
-          "summary": "",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 24,
-          "isHighlight": true
-        },
-        {
-          "id": "1ki7jfo",
-          "title": "How Claude remembers your project",
-          "link": "https://uxplanet.org/how-claude-remembers-your-project-b44fc53ba93a?source=rss----819cc2aaeee0---4",
-          "source": "UX Planet",
-          "publishedAt": "2026-07-30T12:37:20.000Z",
-          "summary": "No matter what task Claude Code performs for you, creating context is by far the most important step in this process. When AI has a proper… Continue reading on UX Planet »",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 23,
-          "isHighlight": true
-        },
-        {
-          "id": "rtqxko",
-          "title": "Show HN: Memsprout – share AI context with your teammates",
-          "link": "https://memsprout.com/docs",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T12:29:48Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "jmsnaj",
-          "title": "Design and simulate 16×2 or 20×4 Arduino displays in seconds",
-          "link": "https://www.pockeng.com/tools/lcd.html",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T11:16:49Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "1c6yuv7",
-          "title": "Beyond UI Design: 3 Things You Can Create with Claude Design",
-          "link": "https://uxplanet.org/beyond-ui-design-3-things-you-can-create-with-claude-design-d298573203c8?source=rss----819cc2aaeee0---4",
-          "source": "UX Planet",
-          "publishedAt": "2026-07-30T10:01:50.000Z",
-          "summary": "I’m continuing my experiments with Claude Design, and the more I use this tool, the more I think that Anthropic created a pretty amazing… Continue reading on UX Planet »",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 23,
-          "isHighlight": true
-        },
-        {
-          "id": "1azt1xq",
-          "title": "Ventora Expands Its AI Business Builder to Help Solo Founders",
-          "link": "https://news.ycombinator.com/item?id=49107855",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T09:54:05Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "1adtzsy",
-          "title": "Can we stop the development of using e-mail codes, preventing users from user passwords and password managers?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vap41b/can_we_stop_the_development_of_using_email_codes/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-07-30T09:52:28.000Z",
-          "summary": "Honestly, I can't describe how much this infuriates me. I don't want to open my e-mail, I just want to log in with my password. Half the websites that implement a code-to-email method, block passwords nowadays. I also…",
-          "categories": [],
-          "level": "General",
-          "impactScore": 15,
-          "isHighlight": false
-        },
-        {
-          "id": "hd8bsj",
-          "title": "Show HN: A Dark Cave – minimalist survival/settlement building game",
-          "link": "https://a-dark-cave.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-07-30T08:53:09Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "20lit3",
-          "title": "The company calls us Figma designers. Rather than UX Designer 🥲",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1van5ab/the_company_calls_us_figma_designers_rather_than/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-07-30T07:58:06.000Z",
-          "summary": "As a user experience designer, I work for a mid-range product firm. No one recognizes us as ux designers, let alone ui designers, and we are always referred to as Figma designers. Because of their expertise, we use…",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 17,
-          "isHighlight": false
         }
       ]
     }
