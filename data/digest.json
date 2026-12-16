@@ -1,9 +1,123 @@
 {
-  "updatedAt": "2026-12-16T01:41:33.677Z",
+  "updatedAt": "2026-12-16T16:26:11.359Z",
   "days": [
     {
       "date": "2026-12-16",
       "items": [
+        {
+          "id": "1475l9n",
+          "title": "Show HN: A supermarket where you can push trolleys around with strangers",
+          "link": "https://silencio.es/supermarket",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T15:33:04Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "cvnnbf",
+          "title": "A man who designed Anthropic's wild corporate structure",
+          "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T13:43:08Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "9udepw",
+          "title": "Show HN: Design Wave – A Synthesizing Anorthoscope",
+          "link": "https://reiterate.app/design-wave",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T13:33:35Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "1iiqlvk",
+          "title": "Realtime Linux Beyond Preempt_rt: A Gentle Introduction to Xenomai",
+          "link": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T12:56:38Z",
+          "summary": "",
+          "categories": [],
+          "level": "Beginner",
+          "impactScore": 18,
+          "isHighlight": true
+        },
+        {
+          "id": "jfz45d",
+          "title": "How to Make Claude Code 10x Better",
+          "link": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4",
+          "source": "UX Planet",
+          "publishedAt": "2026-12-16T12:21:58.000Z",
+          "summary": "Many people still think that the key to getting better results from Claude is writing better prompts. Continue reading on UX Planet »",
+          "categories": [],
+          "level": "Beginner",
+          "impactScore": 21,
+          "isHighlight": true
+        },
+        {
+          "id": "4r62wh",
+          "title": "Website is hazardous: news.ycombinator.com – Adblock by AdGuard",
+          "link": "https://reports.adguard.com/en/news.ycombinator.com/report.html",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T07:44:01Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": true
+        },
+        {
+          "id": "1quw9v",
+          "title": "AI isn’t to blame. The people who own it are.",
+          "link": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-16T07:34:32.000Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 26,
+          "isHighlight": true
+        },
+        {
+          "id": "16oqa5e",
+          "title": "I asked AI to design a logo for my cafe",
+          "link": "https://kumailht.com/i-asked-ai-to-design-a-logo-for-my-cafe/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T06:22:35Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": true
+        },
+        {
+          "id": "1lylzcj",
+          "title": "RepoCard: AI-designed social previews for GitHub repos",
+          "link": "https://repocard.xyz/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T05:26:58Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": true
+        },
         {
           "id": "1bzatx5",
           "title": "How a 40-year-old design solution can help a new AI problem",
