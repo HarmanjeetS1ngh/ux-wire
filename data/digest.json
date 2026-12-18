@@ -1,6 +1,242 @@
 {
-  "updatedAt": "2026-12-17T12:01:27.594Z",
+  "updatedAt": "2026-12-18T11:43:15.069Z",
   "days": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "id": "ilj2qo",
+          "title": "Allora FPGA, a Free, Native macOS FPGA Build, Simulate, and Program IDE",
+          "link": "https://news.ycombinator.com/item?id=50947338",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-18T05:25:50Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "1phhwr5",
+          "title": "A UI Designer's Guide to Fixing AI Defaults",
+          "link": "https://world.hey.com/kostac/spot-the-slop-a-ui-designer-s-guide-to-fixing-ai-defaults-4c448c9c",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-18T05:16:55Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "Beginner",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "12lpy0h",
+          "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+          "link": "https://hemanth1999k.github.io/ai-code-review/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-18T02:37:38Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "1d1mde1",
+          "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+          "link": "https://playcateno.com/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-18T02:15:39Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "2c9ibw",
+          "title": "Show HN: Sofatofu, a CRM not designed for humans",
+          "link": "https://sofatofu.com/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T22:36:51Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "11g7krg",
+          "title": "The “jigglenomics” of GTA VI",
+          "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-17T22:06:21.000Z",
+          "summary": "The unique competencies of Scotland in potted, digital form Continue reading on UX Collective »",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "tmhib6",
+          "title": "The safe AI choice means paying a premium to fall behind",
+          "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-17T22:02:57.000Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 26,
+          "isHighlight": true
+        },
+        {
+          "id": "1yshrdc",
+          "title": "Show HN: Turf – a new OpenTofu-based engine, MCP-native",
+          "link": "https://turf.build/get-started/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T20:38:08Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "1igy2q6",
+          "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
+          "link": "https://github.com/dbos-inc/dbos-transact-rust",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T19:45:40Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "19gc75v",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "link": "https://whiteboard.build/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T19:35:30Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "10yx00z",
+          "title": "Really?",
+          "link": "https://github.com/alienlang/alien",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T18:56:32Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "1g8sw5n",
+          "title": "Show HN: Gem Alarm – a mission alarm app without ads or subscriptions",
+          "link": "https://gemalarm.app/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T18:47:21Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "183oyg2",
+          "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+          "link": "https://fold.page/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T15:56:55Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "6b9uh5",
+          "title": "Show HN: Uivars, UI design tokens in one command",
+          "link": "https://github.com/NurRehman/uivars",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T13:57:53Z",
+          "summary": "",
+          "categories": [
+            "Design System"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "14fvp7s",
+          "title": "How to Avoid the Vibe-Coded Design Look When Building with Claude",
+          "link": "https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4",
+          "source": "UX Planet",
+          "publishedAt": "2026-12-17T13:08:49.000Z",
+          "summary": "Best UI Libraries for Claude Code Continue reading on UX Planet »",
+          "categories": [],
+          "level": "Beginner",
+          "impactScore": 21,
+          "isHighlight": true
+        },
+        {
+          "id": "hhiaw3",
+          "title": "Show HN: Peak, autoresearch for your pull requests",
+          "link": "https://peak.unfoldml.com/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T12:51:45Z",
+          "summary": "",
+          "categories": [
+            "Research"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": true
+        },
+        {
+          "id": "110hb33",
+          "title": "Signs of the times: AI tools are taking takeaway posters into the uncanny valley",
+          "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-17T12:25:45Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": true
+        },
+        {
+          "id": "t3zdud",
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "source": "Smashing Magazine",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into…",
+          "categories": [
+            "AI",
+            "Accessibility"
+          ],
+          "level": "Beginner",
+          "impactScore": 31,
+          "isHighlight": true
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [
@@ -21950,291 +22186,6 @@
           "level": "Advanced",
           "impactScore": 20,
           "isHighlight": false
-        }
-      ]
-    },
-    {
-      "date": "2026-08-14",
-      "items": [
-        {
-          "id": "1donxyw",
-          "title": "Show HN: WinCore – Open-Source Windows Utilities for AI and PyTorch",
-          "link": "https://github.com/FWKMultiverse/WinCore",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-14T06:26:14Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "ycdy8",
-          "title": "Framework: The first ePaper design system",
-          "link": "https://trmnl.com/blog/framework-design-system",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-14T05:43:34Z",
-          "summary": "",
-          "categories": [
-            "Design System"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "2j3hxn",
-          "title": "Looking for a UX designer, what should I expect?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vnwiys/looking_for_a_ux_designer_what_should_i_expect/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-14T03:52:44.000Z",
-          "summary": "I'm currently building a social app and I'm struggling hard with the UI/UX design for the app. I have a budget of $1-1.5k for the initial design but I've never hired a UI/UX designer before so I don't know what to…",
-          "categories": [],
-          "level": "General",
-          "impactScore": 15,
-          "isHighlight": false
-        },
-        {
-          "id": "ujhd03",
-          "title": "Show HN: Inplan – Before Start Coding",
-          "link": "https://github.com/melly-lgtm/inplan",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-14T00:29:28Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "1jen01i",
-          "title": "Rosenfeld on the decline of UX and rethinking the work",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vns8eb/rosenfeld_on_the_decline_of_ux_and_rethinking_the/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-14T00:29:13.000Z",
-          "summary": "Louis just posted this. Sure it's in promotion of his Shift UX conference (which is fine - it's a great service for us, along with his book series), but I thought the sentiment was certainly worth bringing here for…",
-          "categories": [],
-          "level": "General",
-          "impactScore": 15,
-          "isHighlight": false
-        },
-        {
-          "id": "kv7yv7",
-          "title": "AI Can Now Design Functional Viruses",
-          "link": "https://spectrum.ieee.org/ai-designed-virus",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T23:54:31Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "5iyi3z",
-          "title": "Rethinking design leadership with swarms and flocks",
-          "link": "https://uxdesign.cc/rethinking-design-leadership-with-swarms-and-flocks-9298db8c59d2?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "publishedAt": "2026-08-13T22:18:13.000Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 24,
-          "isHighlight": true
-        },
-        {
-          "id": "16oqeim",
-          "title": "What Star Wars got wrong about AI (so far)",
-          "link": "https://uxdesign.cc/what-star-wars-got-wrong-about-ai-so-far-227472bd24ea?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "publishedAt": "2026-08-13T22:17:13.000Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 26,
-          "isHighlight": true
-        },
-        {
-          "id": "xwnjw9",
-          "title": "Framer is killing the marketplace… or are they?",
-          "link": "https://uxdesign.cc/framer-is-killing-the-marketplace-or-are-they-cc96a67763b3?source=rss----138adf9c44c---4",
-          "source": "UX Collective",
-          "publishedAt": "2026-08-13T22:16:40.000Z",
-          "summary": "",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 26,
-          "isHighlight": true
-        },
-        {
-          "id": "1blpgon",
-          "title": "Show HN: Hearth – a shared family workspace where an agent can build apps",
-          "link": "https://news.ycombinator.com/item?id=49292004",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T21:18:38Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "fh8un6",
-          "title": "Question for hiring managers",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vnkoz6/question_for_hiring_managers/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-13T19:27:14.000Z",
-          "summary": "Hiring managers: what’s the craziest thing you’ve seen from candidates lately? This is mainly a question for hiring managers / design leads who’ve been involved in hiring UX/UI or Product Designers. With AI making it…",
-          "categories": [
-            "AI",
-            "Career"
-          ],
-          "level": "General",
-          "impactScore": 19,
-          "isHighlight": false
-        },
-        {
-          "id": "15qj2gz",
-          "title": "Show HN: LymeScribe – one computer on your network transcribes for the rest",
-          "link": "https://transcribe.lymestack.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T18:18:42Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "v26qug",
-          "title": "Top 5 Claude Design Tips & Tricks for Product Designers",
-          "link": "https://uxplanet.org/top-5-claude-design-tips-tricks-for-product-designers-1f565d1a36a6?source=rss----819cc2aaeee0---4",
-          "source": "UX Planet",
-          "publishedAt": "2026-08-13T17:03:46.000Z",
-          "summary": "Claude Design is quickly becoming my favorite tool for rapid prototyping. In this article, I want to share a collection of my favorite… Continue reading on UX Planet »",
-          "categories": [
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 23,
-          "isHighlight": true
-        },
-        {
-          "id": "epit",
-          "title": "Show HN: Remarc – comment on anything on your screen and send it to your agent",
-          "link": "https://remarc.app/",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T15:39:58Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "dwxbth",
-          "title": "Show HN: A Rosetta Stone for UI component libraries",
-          "link": "https://www.frontfamily.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T15:35:08Z",
-          "summary": "",
-          "categories": [
-            "Design System"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "1bl8y26",
-          "title": "Design with a Soul: How to make your Vibe-coded site not look like AI Slop",
-          "link": "https://news.ycombinator.com/item?id=49287430",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T15:25:00Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "Beginner",
-          "impactScore": 20,
-          "isHighlight": false
-        },
-        {
-          "id": "1bl8ac2",
-          "title": "Ask HN: Small team devs – how do you collab with UI/UX designers in the AI era?",
-          "link": "https://news.ycombinator.com/item?id=49286334",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T14:16:30Z",
-          "summary": "",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 20,
-          "isHighlight": true
-        },
-        {
-          "id": "hrq2h0",
-          "title": "Show HN: Diffusion PDF – A Diffusion Image Model Embedded Entirely in a PDF File",
-          "link": "https://diffusion.alexvd.dev/",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T13:15:12Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "18m631v",
-          "title": "Show HN: Read it easy – Read-only code editor with an improved Go to Definition",
-          "link": "https://www.readiteasy.app/",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-13T12:30:43Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": false
-        },
-        {
-          "id": "1b21rzq",
-          "title": "What made you think a designer was not as good as you thought they should be?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1vn6suv/what_made_you_think_a_designer_was_not_as_good_as/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-13T10:21:03.000Z",
-          "summary": "I read a sentence here once: \"I work at FAANG, and yeah, we have our share of shit designers.\" Wondered how many of you judged negatively a designer you worked with and what did they do that made you think that?…",
-          "categories": [],
-          "level": "General",
-          "impactScore": 15,
-          "isHighlight": false
-        },
-        {
-          "id": "pozixc",
-          "title": "New EU Guidelines For AI Labelling",
-          "link": "https://smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/",
-          "source": "Smashing Magazine",
-          "publishedAt": "2026-08-13T10:00:00.000Z",
-          "summary": "New EU guidelines, why AI sparkles aren’t enough, when AI labels are required, and what the rules mean for AI-powered features and products.",
-          "categories": [
-            "AI",
-            "Tool"
-          ],
-          "level": "General",
-          "impactScore": 31,
-          "isHighlight": true
         }
       ]
     }
