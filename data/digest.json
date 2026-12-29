@@ -1,6 +1,209 @@
 {
-  "updatedAt": "2026-12-28T14:59:42.581Z",
+  "updatedAt": "2026-12-29T14:08:43.896Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "9q9vi2",
+          "title": "The AI System Design Primer",
+          "link": "https://daneb.github.io/ai-system-design-primer/index.html",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T12:54:44Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": true
+        },
+        {
+          "id": "1dvekdh",
+          "title": "Show HN: SkyCanvasPro – Figma-compatible canvas for AI agents",
+          "link": "https://skycanvaspro.vercel.app",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T12:43:29Z",
+          "summary": "",
+          "categories": [
+            "AI",
+            "Tool"
+          ],
+          "level": "General",
+          "impactScore": 22,
+          "isHighlight": true
+        },
+        {
+          "id": "nvmrc3",
+          "title": "Decoding the future: the evolution of human experience",
+          "link": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-29T10:29:05.000Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 24,
+          "isHighlight": true
+        },
+        {
+          "id": "kdllzi",
+          "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+          "link": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+          "source": "UX Collective",
+          "publishedAt": "2026-12-29T10:28:35.000Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 26,
+          "isHighlight": true
+        },
+        {
+          "id": "4hdv14",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+          "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+          "source": "Smashing Magazine",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated…",
+          "categories": [
+            "Accessibility"
+          ],
+          "level": "General",
+          "impactScore": 29,
+          "isHighlight": true
+        },
+        {
+          "id": "tf9dly",
+          "title": "Ask HN: Help Me Switch from Claude",
+          "link": "https://news.ycombinator.com/item?id=51101377",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T09:49:57Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "5nsuig",
+          "title": "Bakers bemoan impossible cake designs inspired by AI",
+          "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T08:55:59Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "rxytge",
+          "title": "7,644 handcrafted icons for designers, developers, and AI-powered workflows",
+          "link": "https://icons.stylokit.com/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T04:41:35Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "udghft",
+          "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+          "link": "https://buildwithchorus.com/review",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T03:15:26Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "13xxzzt",
+          "title": "Show HN: Kernelvania – A Linux Kernel 2D Platformer",
+          "link": "https://kernelvania.alt-qq.com/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T22:44:38Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "t38jat",
+          "title": "I Am Energised",
+          "link": "https://news.ycombinator.com/item?id=51095705",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T22:43:03Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "gef71",
+          "title": "Show HN: Hen – Modern, Safe, System Programming Language",
+          "link": "https://henlang.github.io/Manual/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T20:05:37Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        },
+        {
+          "id": "m2y545",
+          "title": "10 Plugins That Will 10x Your Claude",
+          "link": "https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4",
+          "source": "UX Planet",
+          "publishedAt": "2026-12-28T19:50:41.000Z",
+          "summary": "Claude AI models and Claude Code are becoming smarter and more powerful with every new release. But even the smartest AI model has… Continue reading on UX Planet »",
+          "categories": [
+            "AI",
+            "Tool"
+          ],
+          "level": "General",
+          "impactScore": 29,
+          "isHighlight": true
+        },
+        {
+          "id": "2qj95r",
+          "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+          "link": "https://kivwick.in/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T18:05:29Z",
+          "summary": "",
+          "categories": [
+            "AI"
+          ],
+          "level": "General",
+          "impactScore": 20,
+          "isHighlight": false
+        },
+        {
+          "id": "1v8kuim",
+          "title": "Show HN: Referencer – Browse product teardowns to design better hardware",
+          "link": "https://referencer.io",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T16:27:44Z",
+          "summary": "",
+          "categories": [],
+          "level": "General",
+          "impactScore": 18,
+          "isHighlight": false
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -21221,130 +21424,6 @@
           "categories": [],
           "level": "General",
           "impactScore": 18,
-          "isHighlight": false
-        }
-      ]
-    },
-    {
-      "date": "2026-08-30",
-      "items": [
-        {
-          "id": "18tuzd4",
-          "title": "Interactive element to give control over the browser's chrome (the collapsing address and navigation bar)",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w2djn8/interactive_element_to_give_control_over_the/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-30T10:04:12.000Z",
-          "summary": "I tried to build such an element for my website to be visible on mobile screens, but it's a pretty difficult task, especially since different browsers are executing the hiding and reappearing of the browser's chrome…",
-          "categories": [],
-          "level": "General",
-          "impactScore": 15,
-          "isHighlight": false
-        },
-        {
-          "id": "10aubif",
-          "title": "\"What counts\" is a design decision, and a 2023 paper puts a number on what it costs the user",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w2bgab/what_counts_is_a_design_decision_and_a_2023_paper/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-30T08:02:54.000Z",
-          "summary": "Every progress display contains a decision that the user never sees: what counts. Not what they did, but which of the things they did the system is willing to record. A 2023 paper in the Journal of Consumer Research…",
-          "categories": [
-            "Research"
-          ],
-          "level": "General",
-          "impactScore": 17,
-          "isHighlight": true
-        },
-        {
-          "id": "8h3syy",
-          "title": "Experienced job hunting, portfolio/case study/resume questions and review — 08/30/26",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w286qe/experienced_job_hunting_portfoliocase_studyresume/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-30T05:00:56.000Z",
-          "summary": "This is a career questions thread intended for Designers with three or more years of professional experience, working at least at their second full time job in the field. If you are early career (looking for or working…",
-          "categories": [
-            "Research",
-            "Career"
-          ],
-          "level": "Advanced",
-          "impactScore": 19,
-          "isHighlight": true
-        },
-        {
-          "id": "nfu6ht",
-          "title": "Breaking into UX/early career: job hunting, how-tos/education/work review — 08/30/26",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w286q8/breaking_into_uxearly_career_job_hunting/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-30T05:00:56.000Z",
-          "summary": "This is a career questions thread intended for people interested in starting work in UX, or for designers with less than three years of formal freelance/professional experience. Please use this thread to ask questions…",
-          "categories": [
-            "Career"
-          ],
-          "level": "General",
-          "impactScore": 17,
-          "isHighlight": true
-        },
-        {
-          "id": "17itwf2",
-          "title": "How would you introduce a product mindset in a developer-driven software company?",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w27nhb/how_would_you_introduce_a_product_mindset_in_a/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-30T04:32:42.000Z",
-          "summary": "(Written with some help from ChatGPT because I don’t want to make a fool of myself. English isn’t my first language 😅 Sorry for the long post!) Hi everyone, this is my first time posting on this sub. I’m a designer at…",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 17,
-          "isHighlight": false
-        },
-        {
-          "id": "1cjuove",
-          "title": "Tell HN: STOP making Vibe Slop websites that LAG on my MBP and workstation",
-          "link": "https://news.ycombinator.com/item?id=49495392",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-30T03:18:56Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": true
-        },
-        {
-          "id": "1cjuopf",
-          "title": "Ask HN: Hard Mode for LLMs",
-          "link": "https://news.ycombinator.com/item?id=49495324",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-30T03:05:48Z",
-          "summary": "",
-          "categories": [],
-          "level": "General",
-          "impactScore": 18,
-          "isHighlight": true
-        },
-        {
-          "id": "1cjs7ru",
-          "title": "Ask HN: How to break Claude Code addiction?",
-          "link": "https://news.ycombinator.com/item?id=49491745",
-          "source": "Hacker News",
-          "publishedAt": "2026-08-29T17:43:13Z",
-          "summary": "",
-          "categories": [],
-          "level": "Beginner",
-          "impactScore": 18,
-          "isHighlight": true
-        },
-        {
-          "id": "zlm9dt",
-          "title": "An appreciation post to all you incredible UX / UI designers",
-          "link": "https://www.reddit.com/r/UXDesign/comments/1w1lclx/an_appreciation_post_to_all_you_incredible_ux_ui/",
-          "source": "r/UXDesign",
-          "publishedAt": "2026-08-29T12:32:14.000Z",
-          "summary": "Thank you ❤️ In this age of AI with so many people generating the same similarly designed web app / mobile app has made me really appreciate the genius of UX / UI designers. Having been a software engineer for over 10…",
-          "categories": [
-            "AI"
-          ],
-          "level": "General",
-          "impactScore": 17,
           "isHighlight": false
         }
       ]
